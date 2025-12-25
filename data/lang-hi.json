@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "subjects": "विषय",
+    "lessons": "पाठ",
+    "quiz": "क्विज़",
+    "profile": "प्रोफ़ाइल",
+    "logout": "लॉगआउट"
+  },
+  "student": {
+    "welcome": "स्वागत है",
+    "lessonsCompleted": "पूरे किए गए पाठ",
+    "quizzesPassed": "पास की गई क्विज़",
+    "totalScore": "कुल स्कोर",
+    "recentActivity": "हाल की गतिविधि",
+    "startLesson": "पाठ शुरू करें",
+    "takeQuiz": "क्विज़ लें",
+    "markComplete": "पूर्ण चिह्नित करें",
+    "viewResults": "परिणाम देखें"
+  },
+  "teacher": {
+    "dashboard": "शिक्षक डैशबोर्ड",
+    "students": "छात्र",
+    "totalStudents": "कुल छात्र",
+    "averagePerformance": "औसत प्रदर्शन",
+    "activeToday": "आज सक्रिय",
+    "studentPerformance": "छात्र प्रदर्शन",
+    "needsHelp": "मदद की जरूरत वाले छात्र",
+    "search": "छात्र खोजें...",
+    "sortByName": "नाम के आधार पर क्रमबद्ध करें",
+    "sortByScore": "स्कोर के आधार पर क्रमबद्ध करें",
+    "sortByProgress": "प्रगति के आधार पर क्रमबद्ध करें"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "next": "अगला",
+    "previous": "पिछला",
+    "submit": "जमा करें",
+    "online": "ऑनलाइन",
+    "offline": "ऑफलाइन",
+    "syncingData": "डेटा सिंक हो रहा है...",
+    "dataNotAvailable": "डेटा उपलब्ध नहीं है"
+  },
+  "quiz": {
+    "question": "प्रश्न",
+    "of": "का",
+    "selectAnswer": "उत्तर चुनें",
+    "correct": "सही है!",
+    "incorrect": "गलत",
+    "quizComplete": "क्विज़ पूरी हुई",
+    "score": "स्कोर",
+    "correctAnswers": "सही उत्तर",
+    "timeTaken": "लगने वाला समय",
+    "retry": "क्विज़ दोबारा लें"
+  }
+}

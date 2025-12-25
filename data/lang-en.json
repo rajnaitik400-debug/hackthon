@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "subjects": "Subjects",
+    "lessons": "Lessons",
+    "quiz": "Quiz",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "student": {
+    "welcome": "Welcome",
+    "lessonsCompleted": "Lessons Completed",
+    "quizzesPassed": "Quizzes Passed",
+    "totalScore": "Total Score",
+    "recentActivity": "Recent Activity",
+    "startLesson": "Start Lesson",
+    "takeQuiz": "Take Quiz",
+    "markComplete": "Mark Complete",
+    "viewResults": "View Results"
+  },
+  "teacher": {
+    "dashboard": "Teacher Dashboard",
+    "students": "Students",
+    "totalStudents": "Total Students",
+    "averagePerformance": "Average Performance",
+    "activeToday": "Active Today",
+    "studentPerformance": "Student Performance",
+    "needsHelp": "Students Needing Help",
+    "search": "Search student...",
+    "sortByName": "Sort by Name",
+    "sortByScore": "Sort by Score",
+    "sortByProgress": "Sort by Progress"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "online": "Online",
+    "offline": "Offline",
+    "syncingData": "Syncing data...",
+    "dataNotAvailable": "Data not available"
+  },
+  "quiz": {
+    "question": "Question",
+    "of": "of",
+    "selectAnswer": "Select an answer",
+    "correct": "Correct!",
+    "incorrect": "Incorrect",
+    "quizComplete": "Quiz Complete",
+    "score": "Score",
+    "correctAnswers": "Correct Answers",
+    "timeTaken": "Time Taken",
+    "retry": "Retry Quiz"
+  }
+}

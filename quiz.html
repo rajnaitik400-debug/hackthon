@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - EduRural STEM</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <a href="./subjects.html" class="back-btn">← Back</a>
+                <h1>Quiz</h1>
+            </div>
+            <div class="header-right">
+                <span class="status-indicator" id="statusIndicator">🟢 Online</span>
+            </div>
+        </header>
+
+        <div class="content-container">
+            <div class="quiz-container">
+                <!-- Progress Bar -->
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">Question 1 of 5</p>
+                </div>
+
+                <!-- Quiz Questions -->
+                <div class="quiz-question-card" id="questionCard">
+                    <div class="question-number" id="questionNumber">Question 1</div>
+                    <h2 id="questionText"></h2>
+
+                    <div class="options-list" id="optionsList">
+                        <!-- Populated by JavaScript -->
+                    </div>
+
+                    <div class="quiz-actions">
+                        <button class="btn btn-secondary" id="prevBtn" style="display:none;">← Previous</button>
+                        <button class="btn btn-primary" id="nextBtn">Next →</button>
+                    </div>
+
+                    <div id="feedbackMessage" class="feedback-message" style="display:none;"></div>
+                </div>
+
+                <!-- Results Screen -->
+                <div class="results-screen" id="resultsScreen" style="display:none;">
+                    <h2>Quiz Complete! 🎉</h2>
+                    <div class="score-circle">
+                        <div class="score-value" id="scoreValue">0%</div>
+                        <p>Score</p>
+                    </div>
+                    <div class="result-details">
+                        <p>Correct Answers: <strong id="correctCount">0</strong>/5</p>
+                        <p>Time Taken: <strong id="timeTaken">0s</strong></p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-primary" id="retryBtn">Retry Quiz</button>
+                        <a href="./subjects.html" class="btn btn-secondary">Back to Subjects</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="offline-banner" id="offlineBanner" style="display:none;">
+            ⚠️ Offline Mode - Your score will sync when online
+        </div>
+    </div>
+
+    <script src="./js/firebase.js"></script>
+    <script src="./js/offline-db.js"></script>
+    <script src="./js/sync.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/student.js"></script>
+</body>
+</html>

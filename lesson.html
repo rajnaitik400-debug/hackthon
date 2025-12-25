@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson - EduRural STEM</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <a href="./subjects.html" class="back-btn">← Back</a>
+                <h1 id="lessonTitle">Lesson</h1>
+            </div>
+            <div class="header-right">
+                <span class="status-indicator" id="statusIndicator">🟢 Online</span>
+            </div>
+        </header>
+
+        <div class="content-container">
+            <div class="lesson-card">
+                <div class="lesson-header">
+                    <h2 id="lessonHeading"></h2>
+                    <p class="lesson-subject" id="lessonSubject"></p>
+                </div>
+
+                <div class="lesson-content" id="lessonContent">
+                    <!-- Populated by JavaScript -->
+                </div>
+
+                <div class="lesson-actions">
+                    <button class="btn btn-secondary" id="markCompleteBtn">✓ Mark Complete</button>
+                    <a href="./quiz.html" class="btn btn-primary" id="startQuizBtn" style="display:none;">Take Quiz →</a>
+                </div>
+
+                <div id="completionMessage" class="success-message" style="display:none;">
+                    ✓ Lesson marked as complete! Ready for the quiz?
+                </div>
+            </div>
+        </div>
+
+        <div class="offline-banner" id="offlineBanner" style="display:none;">
+            ⚠️ Offline Mode - Changes will sync when online
+        </div>
+    </div>
+
+    <script src="./js/firebase.js"></script>
+    <script src="./js/offline-db.js"></script>
+    <script src="./js/sync.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/student.js"></script>
+</body>
+</html>

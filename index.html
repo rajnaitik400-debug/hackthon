@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduRural STEM - Offline-first PWA for rural students">
+    <title>EduRural STEM</title>
+    <link rel="manifest" href="./public/manifest.json">
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%234CAF50' width='192' height='192'/><text x='96' y='120' font-size='100' fill='white' text-anchor='middle' font-weight='bold'>E</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%234CAF50' width='192' height='192'/><text x='96' y='120' font-size='100' fill='white' text-anchor='middle' font-weight='bold'>E</text></svg>">
+    <meta name="theme-color" content="#4CAF50">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="landing-container">
+        <div class="landing-header">
+            <div class="logo">📚</div>
+            <h1>EduRural STEM</h1>
+            <p class="tagline">Learn Offline, Grow Online</p>
+        </div>
+
+        <div class="landing-content">
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <h3>Offline First</h3>
+                <p>Learn anywhere, even without internet</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Installable App</h3>
+                <p>Works like a native app on your phone</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast & Lightweight</h3>
+                <p>Optimized for low-end devices</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎓</div>
+                <h3>STEM Learning</h3>
+                <p>Science, Technology, Engineering, Math</p>
+            </div>
+        </div>
+
+        <div class="landing-buttons">
+            <a href="./login.html" class="btn btn-primary">Get Started</a>
+            <p class="offline-note" id="offlineNote" style="display:none;">⚠️ You are offline. App will work with cached content.</p>
+        </div>
+    </div>
+
+    <script src="./js/firebase.js"></script>
+    <script src="./js/offline-db.js"></script>
+    <script src="./js/sync.js"></script>
+    <script>
+        // Register service worker
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('./public/sw.js')
+                .then(reg => console.log('SW registered:', reg))
+                .catch(err => console.log('SW registration failed:', err));
+        }
+
+        // Check online status
+        window.addEventListener('online', () => document.body.classList.remove('offline'));
+        window.addEventListener('offline', () => document.body.classList.add('offline'));
+        
+        if (!navigator.onLine) {
+            document.body.classList.add('offline');
+            document.getElementById('offlineNote').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

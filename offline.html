@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline Mode - EduRural STEM</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="offline-container">
+        <div class="offline-card">
+            <div class="offline-icon">📡</div>
+            <h1>Offline Mode</h1>
+            <p>You are currently offline. The app will work with cached content.</p>
+
+            <div class="offline-features">
+                <h3>What you can do offline:</h3>
+                <ul>
+                    <li>✓ View cached lessons</li>
+                    <li>✓ Take quizzes</li>
+                    <li>✓ View your dashboard</li>
+                    <li>✓ Save your progress</li>
+                </ul>
+                <h3>What will sync when online:</h3>
+                <ul>
+                    <li>📤 Quiz scores</li>
+                    <li>📤 Lesson completion status</li>
+                    <li>📤 Progress updates</li>
+                </ul>
+            </div>
+
+            <div class="offline-status">
+                <p id="offlineStatus">Waiting for internet connection...</p>
+            </div>
+
+            <button class="btn btn-primary" onclick="window.location.href='./student-dashboard.html'">Go to Dashboard</button>
+        </div>
+    </div>
+
+    <script>
+        // Monitor online status
+        window.addEventListener('online', () => {
+            document.getElementById('offlineStatus').textContent = '🟢 You are back online!';
+            setTimeout(() => {
+                window.location.href = './student-dashboard.html';
+            }, 2000);
+        });
+    </script>
+</body>
+</html>

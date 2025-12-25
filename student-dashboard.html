@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - EduRural STEM</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-left">
+                <h1>📚 EduRural STEM</h1>
+            </div>
+            <div class="header-right">
+                <button class="btn-language" id="langToggle">English</button>
+                <span class="status-indicator" id="statusIndicator">🟢 Online</span>
+                <button class="btn-logout" id="logoutBtn">Logout</button>
+            </div>
+        </header>
+
+        <div class="dashboard-container">
+            <!-- Student Profile Section -->
+            <div class="profile-section">
+                <div class="profile-card">
+                    <div class="profile-avatar">👤</div>
+                    <div class="profile-info">
+                        <h2 id="studentName">Student</h2>
+                        <p id="welcomeMessage">Welcome back!</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-label">Lessons Completed</div>
+                        <div class="stat-value" id="lessonsCompleted">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Quizzes Passed</div>
+                        <div class="stat-value" id="quizzesPassed">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Total Score</div>
+                        <div class="stat-value" id="totalScore">0%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subjects Section -->
+            <div class="subjects-section">
+                <h2>📖 Subjects</h2>
+                <div class="subjects-grid" id="subjectsGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="activity-section">
+                <h2>📋 Recent Activity</h2>
+                <div class="activity-list" id="activityList">
+                    <p class="empty-state">No recent activity</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offline Mode Banner -->
+        <div class="offline-banner" id="offlineBanner" style="display:none;">
+            ⚠️ Offline Mode - Changes will sync when online
+        </div>
+    </div>
+
+    <script src="./js/firebase.js"></script>
+    <script src="./js/offline-db.js"></script>
+    <script src="./js/sync.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/student.js"></script>
+</body>
+</html>

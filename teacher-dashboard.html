@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard - EduRural STEM</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-left">
+                <h1>👨‍🏫 Teacher Dashboard</h1>
+            </div>
+            <div class="header-right">
+                <span class="status-indicator" id="statusIndicator">🟢 Online</span>
+                <button class="btn-logout" id="logoutBtn">Logout</button>
+            </div>
+        </header>
+
+        <div class="dashboard-container">
+            <!-- Teacher Stats -->
+            <div class="teacher-stats">
+                <div class="stat-card">
+                    <div class="stat-label">Total Students</div>
+                    <div class="stat-value" id="totalStudents">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Avg. Performance</div>
+                    <div class="stat-value" id="avgPerformance">0%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Active Today</div>
+                    <div class="stat-value" id="activeToday">0</div>
+                </div>
+            </div>
+
+            <!-- Student List -->
+            <div class="students-section">
+                <h2>📚 Student Performance</h2>
+                
+                <div class="filter-bar">
+                    <input type="text" id="searchBox" class="search-input" placeholder="Search student by name...">
+                    <select id="sortFilter" class="sort-select">
+                        <option value="name">Sort by Name</option>
+                        <option value="score">Sort by Score (Low to High)</option>
+                        <option value="progress">Sort by Progress</option>
+                    </select>
+                </div>
+
+                <div class="students-list" id="studentsList">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Weak Students Alert -->
+            <div class="weak-students-section">
+                <h2>⚠️ Students Needing Help</h2>
+                <div class="weak-students-list" id="weakStudentsList">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <div class="offline-banner" id="offlineBanner" style="display:none;">
+            ⚠️ Offline Mode - Data will sync when online
+        </div>
+    </div>
+
+    <script src="./js/firebase.js"></script>
+    <script src="./js/offline-db.js"></script>
+    <script src="./js/sync.js"></script>
+    <script src="./js/auth.js"></script>
+    <script src="./js/teacher.js"></script>
+</body>
+</html>

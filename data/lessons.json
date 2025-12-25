@@ -1,0 +1,48 @@
+{
+  "lessons": [
+    {
+      "id": "math-101",
+      "subject": "Math",
+      "title": "Basic Algebra",
+      "description": "Learn the fundamentals of algebra",
+      "content": "<h3>Introduction to Algebra</h3><p>Algebra is a branch of mathematics dealing with symbols and rules for manipulating symbols. In elementary algebra, these symbols represent quantities without fixed values, known as variables.</p><h3>Key Concepts:</h3><ul><li><strong>Variables:</strong> Symbols (usually letters) representing unknown numbers</li><li><strong>Equations:</strong> Mathematical statements asserting the equality of two expressions</li><li><strong>Operations:</strong> Addition, subtraction, multiplication, and division</li></ul><h3>Example Problem:</h3><p>Solve: x + 5 = 12</p><p>Solution: x = 12 - 5 = 7</p>",
+      "imageUrl": "",
+      "duration": "15 minutes",
+      "difficulty": "Beginner",
+      "completed": false
+    },
+    {
+      "id": "math-102",
+      "subject": "Math",
+      "title": "Geometry Basics",
+      "description": "Understanding shapes and space",
+      "content": "<h3>Introduction to Geometry</h3><p>Geometry is the branch of mathematics concerned with the properties and relationships of points, lines, surfaces, and solids.</p><h3>Basic Shapes:</h3><ul><li><strong>Circle:</strong> A round shape with no corners (radius, diameter, circumference)</li><li><strong>Triangle:</strong> A shape with 3 sides and 3 angles (sum = 180°)</li><li><strong>Square:</strong> A shape with 4 equal sides and 4 right angles</li><li><strong>Rectangle:</strong> A shape with 4 sides (opposite sides equal)</li></ul><h3>Formulas:</h3><p>Square Area: side × side</p><p>Triangle Area: (base × height) / 2</p>",
+      "imageUrl": "",
+      "duration": "20 minutes",
+      "difficulty": "Beginner",
+      "completed": false
+    },
+    {
+      "id": "science-101",
+      "subject": "Science",
+      "title": "The Water Cycle",
+      "description": "Understanding how water moves on Earth",
+      "content": "<h3>The Water Cycle</h3><p>The water cycle is the continuous movement of water on Earth. It involves four main processes: evaporation, condensation, precipitation, and collection.</p><h3>Four Main Stages:</h3><ul><li><strong>Evaporation:</strong> Water from oceans, rivers, and lakes turns into water vapor due to heat from the sun</li><li><strong>Condensation:</strong> Water vapor cools and turns into liquid water droplets, forming clouds</li><li><strong>Precipitation:</strong> Water falls from clouds as rain, snow, sleet, or hail</li><li><strong>Collection:</strong> Water collects in oceans, rivers, lakes, and ground</li></ul><h3>Importance:</h3><p>The water cycle is essential for life on Earth as it distributes fresh water across the planet.</p>",
+      "imageUrl": "",
+      "duration": "18 minutes",
+      "difficulty": "Beginner",
+      "completed": false
+    },
+    {
+      "id": "science-102",
+      "subject": "Science",
+      "title": "Photosynthesis",
+      "description": "How plants make their own food",
+      "content": "<h3>Photosynthesis</h3><p>Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in glucose.</p><h3>The Equation:</h3><p>6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂</p><h3>Where it Happens:</h3><p>Photosynthesis occurs in the chloroplasts of plant cells, specifically in structures called thylakoids and the stroma.</p><h3>Two Stages:</h3><ul><li><strong>Light-Dependent Reactions:</strong> Occur in thylakoid membranes, require light</li><li><strong>Light-Independent Reactions (Calvin Cycle):</strong> Occur in stroma, don't directly require light</li></ul><h3>Products:</h3><ul><li>Glucose (C₆H₁₂O₆) - food for the plant</li><li>Oxygen (O₂) - released into the atmosphere</li></ul>",
+      "imageUrl": "",
+      "duration": "22 minutes",
+      "difficulty": "Intermediate",
+      "completed": false
+    }
+  ]
+}
